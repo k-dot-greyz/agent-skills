@@ -55,7 +55,7 @@ Plain Markdown, no code block, so links are clickable:
 - `media[]` images are attached under the card as images, not written as paths, with `alt` or `caption` as the image caption. 1–4 images are attached inline; more than 4 are combined into one contact sheet.
 - Cost, risk and reversibility appear only when non-trivial (cost unknown/non-zero, risk med/high, not reversible); full detail stays in the JSON.
 - Origin links use a `sand-msg` jump link for a same-chat message, or an https issue/PR/Page link elsewhere. `sand-msg` links work only inside the chat app, not in Slack or email.
-- Tap-to-answer: when `answer_ui` is `question_card` (for example an open card with 2–6 clear options), the relaying bot also sends a question card with one button per option (`chat_label`), so the human can tap instead of typing. The tapped label is stored verbatim as `decision.verbatim_quote` with `channel: question_card`. Free-text answers are still allowed.
+- Tap-to-answer: when `answer_ui` is `question_card` (for example an open card with 2–6 clear options), the relaying bot also sends a question card with one button per option (`chat_label`), so the human can tap instead of typing. The tapped label is stored verbatim as `decision.verbatim_quote` with `channel: question_card`. Free-text answers are still allowed. Where a chat can't show question cards, the human types their answer, which is stored verbatim with its message ref.
 - The v1.1 code-block render stays available as `--render` for logs and GitHub issues.
 
 ## Rollout
